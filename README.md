@@ -3,15 +3,15 @@ This is a simple ML project written in Python to predict whether customers are l
 
 The project uses Telco customer churn dataset (https://www.kaggle.com/datasets/blastchar/telco-customer-churn). The following Python libraries were used:
 
-Pandas – for data manipulation and preprocessing
-Plotly – data visualization
-Scikit-learn – machine learning, data splitting, and model evaluation
+- Pandas: for data manipulation and preprocessing
+- Plotly: data visualization
+- Scikit-learn: machine learning, data splitting, and model evaluation
 
 ## Machine Learning Model
 
 The project uses Logistic Regression to classify customers into two categories:
 
-0 – customer stays
+0 – customer stays 
 1 – customer churns
 
 ## Installation
